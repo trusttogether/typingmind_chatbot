@@ -1,0 +1,60 @@
+{
+  "user": [
+    {
+      "role": "TENANT_AGENT",
+      "updated_at": "2025-05-02T05:17:59.329Z",
+      "created_at": "2025-05-02T05:17:59.329Z",
+      "email": "ebaylos53@gmail.com",
+      "id": "8277cc79-f98b-4a7e-8b82-9582277d46f4",
+      "name": "Carolyn ",
+      "organization_id": "natpat809"
+    },
+    {
+      "role": "TENANT_ADMIN",
+      "updated_at": "2025-05-13T09:13:17.300Z",
+      "created_at": "2025-05-13T09:13:17.300Z",
+      "email": "care@natpat.com",
+      "id": "b367fa7e-57f9-41fe-973f-7a971aa748de",
+      "name": "NatPat Care Team",
+      "organization_id": "natpat809"
+    },
+    {
+      "image_url": "https://s3-us-west-2.amazonaws.com/richpanel-assets/pictures-Prod/f29a623e-fb42-4740-856d-069b2e793b44.jpeg",
+      "role": "TENANT_ADMIN",
+      "updated_at": "2023-03-01T14:48:59.807Z",
+      "created_at": "2023-03-01T14:48:59.807Z",
+      "email": "deepan@richpanel.com",
+      "id": "067d9beb-acba-4520-98f9-8c87b8cac36a",
+      "name": "Deepan ",
+      "organization_id": "natpat809"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "updated_at": "2025-03-07T18:12:40.489Z",
+      "created_at": "2025-03-07T18:12:40.489Z",
+      "email": "smriti@richpanel.com",
+      "id": "ec0b1170-a826-4d2a-b4b8-03a6fc0315cf",
+      "name": "Smriti Jayasankar",
+      "organization_id": "natpat809"
+    },
+    {
+      "role": "TENANT_AGENT",
+      "updated_at": "2025-05-02T05:17:59.339Z",
+      "created_at": "2025-05-02T05:17:59.339Z",
+      "email": "malabomatheresa15@gmail.com",
+      "id": "2a0eb385-0f4d-4042-be67-12d2df680fa4",
+      "name": "Caz ",
+      "organization_id": "natpat809"
+    },
+    {
+      "image_url": null,
+      "role": "SYSTEM_ADMIN",
+      "updated_at": "2025-02-19T12:47:47.585Z",
+      "created_at": "2025-02-19T12:47:47.585Z",
+      "email": "ram@richpanel.com",
+      "id": "5fb9843d-a4e5-4387-8b7b-d57b3d107e10",
+      "name": "Ramkumar Rengasamy",
+      "organization_id": "natpat809"
+    }
+  ]
+}

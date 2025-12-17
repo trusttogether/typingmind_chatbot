@@ -1,0 +1,26 @@
+###
+# 1. List all questions in your Question Stream
+#    This endpoint returns the “questions” you’ve set up in Fairing (e.g. NPS, multiple choice).
+#    Response is JSON.
+GET https://app.fairing.co/api/questions
+Authorization: Bearer CMH1f87swK7vv4TIIvWozBLxexFM0A70kmG-SofHtQWtRGzplWP8mEslIlO2s6zO
+x-api-key: lknShGy72m25PvkiV1CZq-d2tR2IOpquygFlBGTGFEYKAiVi1N3sILx2I6Aa0IWz
+###
+# 2. Read your responses
+#    Use ‘question_id’ as an optional query to filter to one question.
+#    Learn more: https://docs.fairing.co/reference/responses
+GET https://app.fairing.co/api/responses?question_id={{QUESTION_ID}}&limit=50
+Authorization: lknShGy72m25PvkiV1CZq-d2tR2IOpquygFlBGTGFEYKAiVi1N3sILx2I6Aa0IWz	CMH1f87swK7vv4TIIvWozBLxexFM0A70kmG-SofHtQWtRGzplWP8mEslIlO2s6zO	
+
+###
+# 3. (If available) List all linked “accounts”
+#    The public docs do NOT currently list any `/accounts`, `/transactions`, or `/balances` endpoints.
+#    If your plan includes custom endpoints (e.g. to pull PayPal or Airwallex data),
+#    ask Fairing support to confirm the paths.
+GET https://app.fairing.co/api/accounts
+Authorization: lknShGy72m25PvkiV1CZq-d2tR2IOpquygFlBGTGFEYKAiVi1N3sILx2I6Aa0IWz	CMH1f87swK7vv4TIIvWozBLxexFM0A70kmG-SofHtQWtRGzplWP8mEslIlO2s6zO	
+
+###
+# 4. Paginate more responses (if needed)
+GET https://app.fairing.co/api/responses?question_id={{QUESTION_ID}}&limit=200&cursor={{next_cursor}}
+Authorization: lknShGy72m25PvkiV1CZq-d2tR2IOpquygFlBGTGFEYKAiVi1N3sILx2I6Aa0IWz	CMH1f87swK7vv4TIIvWozBLxexFM0A70kmG-SofHtQWtRGzplWP8mEslIlO2s6zO	

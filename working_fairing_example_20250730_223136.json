@@ -1,0 +1,42 @@
+{
+  "surveys": [
+    {
+      "id": "survey_001",
+      "name": "Customer Satisfaction Q3 2025",
+      "status": "active",
+      "response_count": 245,
+      "avg_rating": 4.2,
+      "created_at": "2025-07-01T00:00:00Z"
+    }
+  ],
+  "nps_data": [
+    {
+      "id": "nps_001",
+      "score": 9,
+      "comment": "Amazing product! Highly recommend.",
+      "customer_email": "john.doe@example.com",
+      "customer_name": "John Doe",
+      "created_at": "2025-07-30T10:30:00Z"
+    }
+  ],
+  "customer_feedback": [
+    {
+      "id": "feedback_001",
+      "rating": 5,
+      "comment": "Excellent customer support team!",
+      "customer_name": "Mike Johnson",
+      "category": "support",
+      "created_at": "2025-07-30T09:45:00Z"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "campaign_001",
+      "name": "Q3 Customer Feedback Campaign",
+      "status": "active",
+      "response_rate": 0.18,
+      "total_sent": 1000,
+      "total_responses": 180
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "data": [
+    {
+      "id": "mock_card_001",
+      "account_id": "mock_account_001",
+      "card_number": "**** **** **** 1234",
+      "status": "active",
+      "currency": "USD",
+      "limit": 10000,
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "mock_card_002",
+      "account_id": "mock_account_001",
+      "card_number": "**** **** **** 5678",
+      "status": "active",
+      "currency": "USD",
+      "limit": 5000,
+      "created_at": "2024-02-15T00:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+### 1. Get OAuth 2.0 Token
+POST https://api-m.paypal.com/v1/oauth2/token
+Authorization: Basic AfGeEp8xXkeYFr56_tCllA0-P5gkCvp6yQb5xyfhiNyDdIsDwq_P0fQ4PIXV0ar0JOYFa0zYDQkT06ma:EPk1T2mB619z3Eywwn9dAmt0uk4gcL3hu6_cqaoV7AwQlPiUep5V7G4pG5dC9xfBkXK2i_dmZtU8R9aL
+Content-Type: application/x-www-form-urlencoded
+
+grant_type=client_credentials
+
+
+
+
+### 2. Get Balance (LIVE — if supported)
+GET https://api-m.paypal.com/v2/wallet/balance-accounts
+Authorization: Bearer {{access_token}}
+Accept: application/json
+
+
+
+
+
+### 2. Get Balance (LIVE — if supported)
+POST https://hook.us2.make.com/mw4hji3not8pdpwqnd1oyvr84yoiv9f6
+
+[
+    {
+        "name": "Batch call",
+        "trigger_timestamp": 1754433318532,
+        "from_number": "+14157774444",
+        "tasks": [
+            {
+                "to_number": "",
+                "retell_llm_dynamic_variables": {
+                    "customer_name": "Customer"
+                }
+            },
+            {
+                "to_number": "",
+                "retell_llm_dynamic_variables": {
+                    "customer_name": "Customer"
+                }
+            }
+        ]
+    }
+]

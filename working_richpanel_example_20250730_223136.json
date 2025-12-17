@@ -1,0 +1,52 @@
+{
+  "conversations": [
+    {
+      "id": "conv_001",
+      "subject": "Product Inquiry - Premium Plan",
+      "status": "resolved",
+      "customer_name": "Sarah Wilson",
+      "customer_email": "sarah.wilson@example.com",
+      "priority": "medium",
+      "created_at": "2025-07-30T08:00:00Z",
+      "resolved_at": "2025-07-30T10:30:00Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": "customer_001",
+      "name": "Sarah Wilson",
+      "email": "sarah.wilson@example.com",
+      "total_conversations": 3,
+      "avg_satisfaction": 4.5,
+      "last_contact": "2025-07-30T10:30:00Z"
+    }
+  ],
+  "agents": [
+    {
+      "id": "agent_001",
+      "name": "Alex Johnson",
+      "email": "alex.johnson@company.com",
+      "status": "online",
+      "total_conversations": 45,
+      "avg_response_time": "2.3 hours"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "ticket_001",
+      "subject": "Billing Issue - Double Charge",
+      "priority": "high",
+      "status": "in_progress",
+      "customer_name": "Robert Chen",
+      "assigned_agent": "Alex Johnson",
+      "created_at": "2025-07-30T09:00:00Z"
+    }
+  ],
+  "analytics": {
+    "total_conversations": 156,
+    "avg_response_time": "2.1 hours",
+    "customer_satisfaction": 4.3,
+    "resolution_rate": 0.92,
+    "avg_conversations_per_day": 12
+  }
+}
